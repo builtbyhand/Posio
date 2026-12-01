@@ -1,28 +1,28 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
+    android:viewportWidth="140"
+    android:viewportHeight="140">
     <group
-        android:scaleX="0.38"
-        android:scaleY="0.38"
-        android:translateX="5.36"
-        android:translateY="3.65">
-        <!-- Classic rangefinder body with lens cutout & viewfinder cutout -->
+        android:pivotX="70"
+        android:pivotY="70"
+        android:scaleX="0.64"
+        android:scaleY="0.64">
+        <!-- Top-left shutter button bump -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M36,33 H50 A4,4 0 0,1 54,37 V43 H32 V37 A4,4 0 0,1 36,33 Z" />
+
+        <!-- Camera body with cutouts for left indicator, right viewfinder, and center lens -->
         <path
             android:fillColor="#FFFFFFFF"
             android:fillType="evenOdd"
-            android:pathData="M68,88 L74,88 L74,78 C74,74 77,71 81,71 L97,71 C101,71 104,74 104,78 L104,88 L188,88 C200,88 210,98 210,110 L210,172 C210,184 200,194 188,194 L68,194 C56,194 46,184 46,172 L46,110 C46,98 56,88 68,88 Z M134,108 A34,34 0 1,0 134,176 A34,34 0 1,0 134,108 Z M176,102 L192,102 C195,102 197,104 197,107 L197,117 C197,120 195,122 192,122 L176,122 C173,122 171,120 171,117 L171,107 C171,104 173,102 176,102 Z" />
-        <!-- Concentric lens element -->
+            android:pathData="M28,42 H112 A14,14 0 0,1 126,56 V94 A14,14 0 0,1 112,108 H28 A14,14 0 0,1 14,94 V56 A14,14 0 0,1 28,42 Z M32,54 A3,3 0 0,0 29,57 V60 A3,3 0 0,0 32,63 H37 A3,3 0 0,0 40,60 V57 A3,3 0 0,0 37,54 Z M101,51 A3.5,3.5 0 0,0 97.5,54.5 V60.5 A3.5,3.5 0 0,0 101,64 H111 A3.5,3.5 0 0,0 114.5,60.5 V54.5 A3.5,3.5 0 0,0 111,51 Z M70,55 A20,20 0 1,0 70,95 A20,20 0 1,0 70,55 Z" />
+
+        <!-- White inner lens ring with dark center dot -->
         <path
             android:fillColor="#FFFFFFFF"
-            android:pathData="M134,122 A20,20 0 1,0 134,162 A20,20 0 1,0 134,122 Z" />
-        <path
-            android:fillColor="#FF000000"
-            android:pathData="M134,133 A9,9 0 1,0 134,151 A9,9 0 1,0 134,133 Z" />
-        <!-- Rangefinder window -->
-        <path
-            android:fillColor="#FF000000"
-            android:pathData="M67,104 L77,104 A3,3 0 0,1 80,107 L80,113 A3,3 0 0,1 77,116 L67,116 A3,3 0 0,1 64,113 L64,107 A3,3 0 0,1 67,104 Z" />
+            android:fillType="evenOdd"
+            android:pathData="M70,62 A13,13 0 1,0 70,88 A13,13 0 1,0 70,62 Z M70,69.5 A5.5,5.5 0 1,0 70,80.5 A5.5,5.5 0 1,0 70,69.5 Z" />
     </group>
 </vector>
