@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Posio</string>
+    <string name="splash_credit">DEVELOPED BY\nMD MIZAN</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">Camera access needed</string>
+    <string name="permission_rationale">Posio needs camera access to show the live preview and take photos. Your reference pose stays on screen only and is never saved into your photos.</string>
+    <string name="permission_grant">Grant permission</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="storage_permission_required">Storage permission is required to save photos on this Android version.</string>
+
+    <!-- Top bar content descriptions -->
+    <string name="cd_flash_off">Flash off</string>
+    <string name="cd_flash_auto">Flash auto</string>
+    <string name="cd_flash_on">Flash on</string>
+    <string name="cd_timer_off">Timer off</string>
+    <string name="cd_timer_3s">Timer 3 seconds</string>
+    <string name="cd_timer_10s">Timer 10 seconds</string>
+    <string name="cd_grid_toggle">Toggle rule of thirds grid</string>
+    <string name="cd_aspect_ratio">Change aspect ratio</string>
+    <string name="cd_switch_camera">Switch camera</string>
+    <string name="aspect_4_3">4:3</string>
+    <string name="aspect_16_9">16:9</string>
+    <string name="aspect_1_1">1:1</string>
+    <string name="aspect_full">Full</string>
+
+    <!-- Bottom bar content descriptions -->
+    <string name="cd_shutter">Take photo</string>
+    <string name="cd_shutter_cancel">Cancel countdown</string>
+    <string name="cd_import_reference">Import reference pose</string>
+    <string name="cd_last_photo">Open last captured photo</string>
+
+    <!-- Overlay controls -->
+    <string name="cd_flip_overlay">Flip reference horizontally</string>
+    <string name="cd_lock_overlay">Lock reference overlay</string>
+    <string name="cd_unlock_overlay">Unlock reference overlay</string>
+    <string name="cd_hide_overlay">Hide reference overlay</string>
+    <string name="cd_show_overlay">Show reference overlay</string>
+    <string name="cd_remove_overlay">Remove reference overlay</string>
+    <string name="cd_opacity_slider">Reference overlay opacity</string>
+    <string name="overlay_opacity_label">%1$d%%</string>
+
+    <!-- Feedback messages -->
+    <string name="photo_saved">Photo saved to Pictures/Posio</string>
+    <string name="photo_save_failed">Could not save photo: %1$s</string>
+    <string name="camera_unavailable">No camera available on this device.</string>
+    <string name="camera_init_failed">Could not start camera: %1$s</string>
+    <string name="reference_load_failed">Could not load reference image.</string>
+    <string name="gallery_open_failed">No gallery app found to open the photo.</string>
+</resources>

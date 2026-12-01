@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- Top-left shutter button bump -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,33 H50 A4,4 0 0,1 54,37 V43 H32 V37 A4,4 0 0,1 36,33 Z" />
+
+    <!-- Camera body with cutouts for left indicator, right viewfinder, and center lens -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M28,42 H112 A14,14 0 0,1 126,56 V94 A14,14 0 0,1 112,108 H28 A14,14 0 0,1 14,94 V56 A14,14 0 0,1 28,42 Z M32,54 A3,3 0 0,0 29,57 V60 A3,3 0 0,0 32,63 H37 A3,3 0 0,0 40,60 V57 A3,3 0 0,0 37,54 Z M101,51 A3.5,3.5 0 0,0 97.5,54.5 V60.5 A3.5,3.5 0 0,0 101,64 H111 A3.5,3.5 0 0,0 114.5,60.5 V54.5 A3.5,3.5 0 0,0 111,51 Z M70,55 A20,20 0 1,0 70,95 A20,20 0 1,0 70,55 Z" />
+
+    <!-- White inner lens ring with dark center dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M70,62 A13,13 0 1,0 70,88 A13,13 0 1,0 70,62 Z M70,69.5 A5.5,5.5 0 1,0 70,80.5 A5.5,5.5 0 1,0 70,69.5 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_dark">#FF0F1014</color>
+    <color name="panel_scrim">#99000000</color>
+    <color name="button_scrim">#66000000</color>
+    <color name="accent_primary">#FFFFC107</color>
+    <color name="accent_on_primary">#FF121212</color>
+    <color name="grid_line">#66FFFFFF</color>
+    <color name="focus_ring">#FFFFD54F</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="ic_launcher_background">#FF000000</color>
+    <color name="splash_background">#FF121212</color>
+    <color name="splash_credit_text">#FF9A9A9A</color>
+</resources>

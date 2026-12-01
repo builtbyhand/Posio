@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="top_bar_button_size">48dp</dimen>
+    <dimen name="shutter_outer_size">76dp</dimen>
+    <dimen name="shutter_inner_size">62dp</dimen>
+    <dimen name="bottom_side_button_size">52dp</dimen>
+    <dimen name="overlay_control_button_size">40dp</dimen>
+    <dimen name="focus_ring_size">72dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="panel_corner_radius">20dp</dimen>
+</resources>

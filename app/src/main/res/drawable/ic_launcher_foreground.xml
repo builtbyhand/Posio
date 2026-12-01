@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.38"
+        android:scaleY="0.38"
+        android:translateX="5.36"
+        android:translateY="3.65">
+        <!-- Classic rangefinder body with lens cutout & viewfinder cutout -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M68,88 L74,88 L74,78 C74,74 77,71 81,71 L97,71 C101,71 104,74 104,78 L104,88 L188,88 C200,88 210,98 210,110 L210,172 C210,184 200,194 188,194 L68,194 C56,194 46,184 46,172 L46,110 C46,98 56,88 68,88 Z M134,108 A34,34 0 1,0 134,176 A34,34 0 1,0 134,108 Z M176,102 L192,102 C195,102 197,104 197,107 L197,117 C197,120 195,122 192,122 L176,122 C173,122 171,120 171,117 L171,107 C171,104 173,102 176,102 Z" />
+        <!-- Concentric lens element -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M134,122 A20,20 0 1,0 134,162 A20,20 0 1,0 134,122 Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M134,133 A9,9 0 1,0 134,151 A9,9 0 1,0 134,133 Z" />
+        <!-- Rangefinder window -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M67,104 L77,104 A3,3 0 0,1 80,107 L80,113 A3,3 0 0,1 77,116 L67,116 A3,3 0 0,1 64,113 L64,107 A3,3 0 0,1 67,104 Z" />
+    </group>
+</vector>
