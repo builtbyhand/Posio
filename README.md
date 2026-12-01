@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/builtbyhand/Posio">
+    <img src="docs/icon.png" alt="Posio Logo" width="100" height="100" style="border-radius: 20px;">
+  </a>
+</p>
+
 <div align="center">
 
 # Posio
@@ -7,11 +13,13 @@
 <br/>
 
 <a href="#quick-start"><img src="https://img.shields.io/badge/Docs-Quickstart-111111?style=for-the-badge&logo=gitbook&logoColor=white" alt="Docs"></a>
-<a href="#project-structure"><img src="https://img.shields.io/badge/Architecture-Single%20Activity%20%2B%20MVVM-111111?style=for-the-badge&logo=android&logoColor=white" alt="Architecture"></a>
+<a href="https://github.com/builtbyhand/Posio"><img src="https://img.shields.io/badge/Source-GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Source"></a>
+<a href="https://github.com/builtbyhand/Posio/issues"><img src="https://img.shields.io/badge/Community-Issues%20%26%20Feedback-111111?style=for-the-badge&logo=github&logoColor=white" alt="Issues"></a>
 
 <a href="#quick-start"><img src="https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024%2B)-2E7D32?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
 <a href="#project-structure"><img src="https://img.shields.io/badge/UI-XML%20ViewBinding%20%2B%20Material%203-111111?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material 3"></a>
 
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License"></a>
 <img src="https://img.shields.io/badge/Camera-CameraX%201.7.0-4285F4?style=flat-square" alt="CameraX 1.7.0">
 <img src="https://img.shields.io/badge/Compile%20SDK-37-black?style=flat-square" alt="Compile SDK 37">
 <img src="https://img.shields.io/badge/Network-Zero%20Internet%20Permission-2E7D32?style=flat-square" alt="Zero Internet Permission">
@@ -184,3 +192,9 @@ Posio/
             ├── values/                      # strings, colors, themes, dimens
             └── mipmap-*/                    # Adaptive & fallback launcher icons
 ```
+
+---
+
+## Open Source & Licence
+
+Posio is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for full details.
